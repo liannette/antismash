@@ -93,6 +93,7 @@ Methyltransf_2	O-methyltransferase domain	22	rule_hmms/Methyltransf_2.hmm	PF0089
 Methyltransf_24	Methyltransferase domain	26	rule_hmms/Methyltransf_24.hmm	PF13578.13
 Methyltransf_25	Methyltransferase domain	27	rule_hmms/Methyltransf_25.hmm	PF13649.13
 Methyltransf_3	O-methyltransferase	22	rule_hmms/Methyltransf_3.hmm	PF01596.24
+MM_CoA_mutase	Methylmalonyl-CoA mutase	22	rule_hmms/MM_CoA_mutase.hmm	PF01642.29
 MR_MLE_C	Enolase C-terminal domain-like	29	rule_hmms/MR_MLE_C.hmm	PF13378.13
 MTAP	S-methyl-5'-thioadenosine phosphorylase	274	rule_hmms/MTAP.hmm	TIGR01694.1
 N6_N4_Mtase	DNA methylase	26	rule_hmms/N6_N4_Mtase.hmm	PF01555.25
